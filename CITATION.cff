@@ -1,0 +1,28 @@
+cff-version: "1.2.0"
+message: "If you use this code in your research, please cite the paper below."
+title: "ILMIL"
+type: "software"
+authors:
+  - name: "方维维"
+  - name: "陈爱方"
+  - name: "孟娜"
+  - name: "程虎威"
+  - name: "王清立"
+repository-code: "https://github.com/fangvv/ILMIL"
+url: "https://fangvv.github.io/ILMIL/"
+preferred-citation:
+  type: "article"
+  title: "基于知识蒸馏的目标检测模型增量深度学习方法"
+  authors:
+    - name: "方维维"
+    - name: "陈爱方"
+    - name: "孟娜"
+    - name: "程虎威"
+    - name: "王清立"
+  journal: "工程科学与技术"
+  year: 2022
+  volume: "54"
+  issue: "6"
+  start: "59"
+  end: "66"
+  doi: "10.15961/j.jsuese.202100925"

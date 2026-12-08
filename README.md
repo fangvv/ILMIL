@@ -212,6 +212,7 @@ If you find ILMIL useful or relevant to your project and research, please kindly
   number={6},
   pages={59--66},
   year={2022},
+  doi={10.15961/j.jsuese.202100925},
   publisher={工程科学与技术}
 }
 ```
